@@ -1,0 +1,1 @@
+This will contain detailed information about each cooldown/warmup.
